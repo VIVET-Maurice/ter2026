@@ -16,13 +16,11 @@ Il s'agit d'une version de test globale.
 - **`data/`** : Annuaire des données de résultats triés selon la quantification (`results_int4`, `results_int8`, `results_int16`).
 
 ### 2. `ter_v17_full_8 bits_opti_better/`
-Il s'agit de la version la plus récente et optimisée, basée sur du 8 bits.
+Il s'agit d'une version machine a état avec division de la matrice en sous bloc (plus facile à synthétiser)
 Elle contient une structure similaire à la v14.1 :
-- **Absence de `config.sv`** (les paramètres sont probablement intégrés ou gérés différemment).
 - **Mêmes déclinaisons logicielles** (Tests bench, Source module, Makefile, Script Python de process).
-- **`transcript`** : Fichier de log généré par le simulateur matériel (ex: ModelSim / QuestaSim) qui trace la dernière exécution.
 
-## 🚀 Comment prendre en main le projet ?
+##  Comment prendre en main le projet ?
 
 1. **Simulation matérielle** : 
    Chaque dossier possède un `Makefile`. Si vous disposez des outils de simulation compatibles installés (ex: ModelSim), placez-vous dans le dossier de la version souhaitée et utilisez la commande :
